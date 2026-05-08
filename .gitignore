@@ -1,0 +1,10 @@
+# 데이터 및 모델 가중치 업로드 방지
+data/
+outputs/
+*.tif
+*.pth
+
+# 파이썬 및 주피터 노트북 찌꺼기 방지
+__pycache__/
+.ipynb_checkpoints/
+.venv/
