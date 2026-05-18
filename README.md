@@ -2,6 +2,12 @@
 Sentinel-2 위성영상을 이용하여 산불 피해지를 탐지하고, 탐지 결과를 GeoTIFF, POLYGON 등의 공간정보로 제작하고 지도로 표출
 데이터 점검, 학습용 데이터 분할, 모델 학습 및 추론 과정 포함
 
+## Data
+
+2016~2022년 대한민국에서 발생한 피해면적 1ha 이상의 산불 중 Sentinel-2 위성 영상으로 식별 가능한 것을 디지타이징한 자료
+산불 303건, 영상-mask 353쌍 (개인 제작)
+- [Reference repository](https://github.com/chaehs5198/sentinel2-forest-fire-segmentation-dataset-kr)
+
 ### Main Workflow
 1. '00_data_check.ipynb'
 파일 구조, 크기, 데이터 분포 등 점검
