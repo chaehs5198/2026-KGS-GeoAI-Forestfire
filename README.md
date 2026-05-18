@@ -34,6 +34,12 @@ venv 권장
 
 ## Dependancy
 
+### Hardware
+학습 및 추론, 데이터 전처리 등 진행: CPU: AMD 9700x RAM: 64GB GPU: RTX4060TI 16GB
+### CUDA
+CUDA Toolkit 버전: 12.4 
+
+### Python Packages
 torch>=2.0.0
 torchvision>=0.15.0
 segmentation-models-pytorch>=0.3.3
