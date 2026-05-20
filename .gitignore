@@ -4,7 +4,11 @@ outputs/
 *.tif
 *.pth
 
+notebooks/etc/
+
 # 파이썬 및 주피터 노트북 찌꺼기 방지
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+.history/
+.vscode/
