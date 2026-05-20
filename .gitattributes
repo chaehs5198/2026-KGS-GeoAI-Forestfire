@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+data/inference_data/case03/T52SDF_20250314T020659_2025005.tif filter=lfs diff=lfs merge=lfs -text
+data/inference_data/case03/T52SDF_20250329T020711_2025005.tif filter=lfs diff=lfs merge=lfs -text
+data/inference_data/case03/T52SDF_20250531mediancomposite_2025005.tif filter=lfs diff=lfs merge=lfs -text
+notebooks/swinunet_imagenet_pretrained/checkpoints/best_swinunet_model.pth filter=lfs diff=lfs merge=lfs -text
+notebooks/swinunet_imagenet_pretrained/checkpoints/last_checkpoint.pth filter=lfs diff=lfs merge=lfs -text
+'*.pth' filter=lfs diff=lfs merge=lfs -text
+data/pretrained_ckpt/swin_tiny_c24_patch4_window8_256.pth filter=lfs diff=lfs merge=lfs -text
