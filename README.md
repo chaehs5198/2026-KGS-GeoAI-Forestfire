@@ -1,6 +1,6 @@
-2026 대한지리학회 GeoAI 공모전 프로젝트
-Sentinel-2 위성영상을 이용하여 산불 피해지를 탐지하고, 탐지 결과를 GeoTIFF, POLYGON 등의 공간정보로 제작하고 지도로 표출
-데이터 점검, 학습용 데이터 분할, 모델 학습 및 추론 과정 포함
+# 2026 대한지리학회 GeoAI 공모전 프로젝트.
+- Sentinel-2 위성영상을 이용하여 산불 피해지를 탐지하고, 탐지 결과를 GeoTIFF, POLYGON 등의 공간정보로 제작하고 지도로 표출.
+- 데이터 점검, 학습용 데이터 분할, 모델 학습 및 추론 과정 포함.
 
 ## Setup
 
@@ -20,6 +20,9 @@ git lfs pull
 2016~2022년 대한민국에서 발생한 피해면적 1ha 이상의 산불 중 Sentinel-2 위성 영상으로 식별 가능한 것을 디지타이징한 자료
 산불 303건, 영상-mask 353쌍 (개인 제작)
 - [Reference repository](https://github.com/chaehs5198/sentinel2-forest-fire-segmentation-dataset-kr)
+
+### Model weights
+- 용량 문제로 모델 가중치는 Swin-Unet + imagenet 사전학습가중치 학습 버전만 업로드
 
 ### Main Workflow
 1. '00_data_check.ipynb'
