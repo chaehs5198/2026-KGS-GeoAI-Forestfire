@@ -8,6 +8,7 @@ notebooks/etc/
 notebooks/swinunet_no_pretrain/
 notebooks/unet_imagenet_pretrained/
 notebooks/unet_no_pretrain/
+notebooks/models/
 #data/forestfire_image_mask/
 #data/forestfire_image_mask/image/
 data/forestfire_image_mask/pre_crop/
@@ -19,3 +20,4 @@ __pycache__/
 .venv/
 .history/
 .vscode/
+*.xml
